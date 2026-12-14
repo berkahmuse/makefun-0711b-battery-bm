@@ -1,8 +1,10 @@
 # What Your Phone Battery Really Thinks of You
 
-[![make.fun bounty](https://img.shields.io/badge/make.fun-bounty-black)](https://make.fun/bounty/u-hamsyh-what-your-phone-battery-really-thinks-of-you-e6ba9db1)
-[![entry](https://img.shields.io/badge/entry-one%20line-blue)](https://make.fun/bounty/u-hamsyh-what-your-phone-battery-really-thinks-of-you-e6ba9db1)
-[![license](https://img.shields.io/badge/license-MIT-green)](https://make.fun/bounty/u-hamsyh-what-your-phone-battery-really-thinks-of-you-e6ba9db1)
+
+
+[![make.fun](https://make.fun/badge/u-hamsyh-what-your-phone-battery-really-thinks-of-you-e6ba9db1.svg)](https://make.fun/bounty/u-hamsyh-what-your-phone-battery-really-thinks-of-you-e6ba9db1)
+[![rank](https://make.fun/badge/u-hamsyh-what-your-phone-battery-really-thinks-of-you-e6ba9db1/berkahmuse/makefun-0711b-battery-bm/rank.svg)](https://make.fun/bounty/u-hamsyh-what-your-phone-battery-really-thinks-of-you-e6ba9db1)
+[![reward](https://make.fun/badge/u-hamsyh-what-your-phone-battery-really-thinks-of-you-e6ba9db1/berkahmuse/makefun-0711b-battery-bm/reward.svg)](https://make.fun/bounty/u-hamsyh-what-your-phone-battery-really-thinks-of-you-e6ba9db1)
 
 One line, 25 words or fewer, from a phone battery at 3% delivering a
 brutally honest verdict on its owner. This entry picks one specific
